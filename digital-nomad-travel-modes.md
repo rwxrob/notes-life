@@ -62,7 +62,7 @@ More importantly: if your target city (whether domestically or internationally) 
 
 **Constraints:** Requires owning a Subaru Outback where you can make permanent modifications like seat removal. Limited to North American road trips when the vehicle is available. Can't easily fly to distant continents without parking the Subaru. Vehicle maintenance and fuel consumption are ongoing costs. Parking in major cities can be expensive or difficult. Water and power storage is finite (typically 3-4 days max). Sleeping in the car between destinations is a supplement to lodging, not a replacement. Not suitable for month-long car-dwelling—Mode 5 (trailer) is better for that. This mode assumes you have organized accommodations at each destination.
 
-## Mode 5: Car plus covered trailer (extended mobile living and financial accumulation)
+## Mode 5: Subaru Outback plus 10x15 trailer (extended mobile living and financial accumulation)
 
 **What you carry:** Everything from Mode 4, plus locked covered 10x15 trailer capacity. Fixie bike mounted inside the trailer (not on roof rack). Extended camping/van-life gear, tools, spare equipment, extended food storage (fuel, water containers), additional power generation equipment, comfortable sleeping setup, seasonal equipment that stays semi-permanently deployed.
 
