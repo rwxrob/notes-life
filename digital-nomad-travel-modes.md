@@ -6,7 +6,7 @@ There are distinct configurations for traveling as a digital nomad, each with di
 
 **What you carry:** Self, backpack (carry-on size), bike messenger bag.
 
-**Characteristics:** Lightest possible travel. Maximum mobility through airports, trains, and city streets. No checked luggage. Everything fits on you or can be held in two hands.
+**Characteristics:** Lightest possible travel. Maximum mobility through airports, trains, and city streets. No checked luggage. Everything fits on you or can be held in two hands. Once at your accommodation, the backpack stays in your hotel room or lodging—only the messenger bag and chain lock go with you for exploring. This separation lets you move through cities completely unencumbered: just a small bag, keys, and a bike lock. No backpack, no weight, maximum mobility.
 
 **Best for:** Quick city trips (3-7 days), hopping between multiple destinations, maximum spontaneity.
 
